@@ -12,7 +12,7 @@ MAIN_MENU() {
     echo -e "\n$1"
   else
     # Mensaje de bienvenida la primera vez
-    echo -e "\nWelcome to My Salon, how can I help you?\n"
+    echo -e "\n Welcome dear customer, how can I help you today?\n"
   fi
 
   # Obtener y mostrar la lista de servicios
@@ -33,12 +33,12 @@ MAIN_MENU() {
   if [[ -z $SERVICE_NAME ]]
   then
     # Volver al menú principal con un mensaje de error
-    MAIN_MENU "I could not find that service. What would you like today?"
+    MAIN_MENU "I'm sorry, i couldn't find that service :(. What would you like today?"
   else
     # El servicio existe, continuar con el proceso
     
     # 1. Obtener el número de teléfono del cliente
-    echo -e "\nWhat's your phone number?"
+    echo -e "\nDear costumer, What's your phone number?"
     read CUSTOMER_PHONE
 
     # 2. Verificar si el cliente existe
